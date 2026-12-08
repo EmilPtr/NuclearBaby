@@ -1,7 +1,7 @@
 # Nuclear Baby
 
 > "First FC, its rlly chopped and fried ngl"
-
+<img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/37b4d37d-de62-4f65-92b3-97ba7c20040e" />
 1 lb antweight combat robot by [Vortex Robotics](https://www.botbrawl.ca/teams/65) (Ontario).
 
 - **Drive:** 4WD
